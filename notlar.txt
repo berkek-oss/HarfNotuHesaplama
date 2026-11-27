@@ -1,0 +1,12 @@
+---------------------
+Ad: Ahmet
+Vize: 80
+Final: 90
+Ortalama: 86.0
+Harf Notu: BA
+---------------------
+Ad: Ahmet
+Vize: 80
+Final: 90
+Ortalama: 86.0
+Harf Notu: BA
